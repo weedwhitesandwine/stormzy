@@ -3,6 +3,7 @@ import Quickshell.Wayland
 import Quickshell.Hyprland
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import "."
 
 // The radar window. One surface for everything: the map, the layer row and
@@ -20,12 +21,12 @@ Item {
   readonly property string pluginId: StormzyState.pluginId
   readonly property string pluginDir: StormzyState.pluginDir
 
-  property color background: Color.popups.background
-  property color foreground: Color.popups.text
-  property color border: Color.popups.border
-  property color accent: Color.accent
-  property color muted: Color.muted
-  property color urgent: Color.urgent
+  property color background: Commons.Color.popups.background
+  property color foreground: Commons.Color.popups.text
+  property color border: Commons.Color.popups.border
+  property color accent: Commons.Color.accent
+  property color muted: Commons.Color.muted
+  property color urgent: Commons.Color.urgent
   property string fontFamily: Style.font.family
   // Comfortable reading sizes: never below 14 px.
   readonly property int fontBody: Math.max(14, Style.font.body)
